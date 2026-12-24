@@ -9,14 +9,14 @@ description = "web-platform-tests Interop Project helpers"
 author = "James Graham"
 author_email = "james@hoppipolla.co.uk"
 license = "BSD-3-Clause"
-version = "0.2.3"
+version = "0.2.4"
 classifiers = [
     "Programming Language :: Rust",
     "Programming Language :: Python :: Implementation :: CPython",
     "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
-  "requests==2.34.2"
+  "requests>=2.32.4"
 ]
 
 
